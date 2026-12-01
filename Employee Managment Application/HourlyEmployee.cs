@@ -12,7 +12,7 @@ namespace Employee_Managment_Application
             : base(employeeID, name, phone, email, dept, SSN)
         {
             if (hoursWorked < 0)
-                throw new Exception("Hours worked cannot be nagative!");
+                throw new Exception("Hours worked cannot be negative!");
 
             this.hoursWorked = hoursWorked;
 

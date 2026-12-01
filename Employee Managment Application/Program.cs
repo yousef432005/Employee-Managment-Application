@@ -172,7 +172,7 @@ while (true)
 
                     case "3":
 
-                        staffSystem.CalcPayroll();
+                        staffSystem.CalculatePayroll();
                         break;
 
                     case "4":
@@ -226,9 +226,9 @@ while (true)
 
                         StaffMember? foundMember = staffSystem.SearchById(mgrId);
 
-                        if (foundMember is Employee mangerEmp)
+                        if (foundMember is Employee managerEmp)
                         {
-                            projects.Add(new Project(pId, loc, mangerEmp, cost));
+                            projects.Add(new Project(pId, loc, managerEmp, cost));
                             Console.WriteLine("Project added successfully!");
                         }
                         else

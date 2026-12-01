@@ -19,7 +19,7 @@ namespace Employee_Managment_Application
             get { return staffList.Count; }
         }
 
-        public void CalcPayroll()
+        public void CalculatePayroll()
         {
             double totalPayroll = 0;
 

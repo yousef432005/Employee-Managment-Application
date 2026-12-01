@@ -8,7 +8,7 @@ namespace Employee_Managment_Application
     {
 
         private double target;
-        private const double CommisionRate = 0.05;
+        private const double CommissionRate = 0.05;
         public double Target
         {
             get => target;
@@ -18,7 +18,7 @@ namespace Employee_Managment_Application
             : base(employeeID, name, phone, email, dept, socialSecurityNumber)
         {
             if (target < 0)
-                throw new Exception("Salary cannot be nagative!");
+                throw new Exception("Target cannot be negative!");
 
             this.target = target;
         }
@@ -30,7 +30,7 @@ namespace Employee_Managment_Application
 
         public override double Pay()
         {
-            return CommisionRate * target;
+            return CommissionRate * target;
         }
     }
 }

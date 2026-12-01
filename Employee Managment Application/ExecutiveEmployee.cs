@@ -12,7 +12,7 @@ namespace Employee_Managment_Application
             : base(employeeID, name, phone, email, dept, SSN, salary)
         {
             if (bonus < 0)
-                throw new Exception("Bonus cannot be nagative!");
+                throw new Exception("Bonus cannot be negative!");
             this.bonus = bonus;
         }
 

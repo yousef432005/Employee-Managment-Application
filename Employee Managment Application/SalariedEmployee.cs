@@ -11,7 +11,7 @@ namespace Employee_Managment_Application
             : base(employeeID, name, phone, email, dept, SSN)
         {
             if (salary < 0)
-                throw new Exception("Salary cannot be nagative!");
+                throw new Exception("Salary cannot be negative!");
 
             Salary = salary;
         }
